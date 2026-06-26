@@ -1,0 +1,8 @@
+#25 June 2026
+Data Types:- 
+- Primitive Data Type - fixed Data types and temporary store the Data..
+- Non-Primiitve Data type - linear expandable size ,No Fixed Data Types and Permanent store the Data.
+
+Which type of Data is being used in application (For ex- A website for a gym has a form which will take data from the user)
+
+Highlight:- Main method is static as the object creation of it is not required , and it shouldn't be called more than once.
